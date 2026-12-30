@@ -1,0 +1,56 @@
+name = "LowRank"
+version = "1.0.0"
+defaultTargets = ["LowRank"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "LowRank"
+roots = [
+  "Bildpaar",
+  "Atomordnung",
+  "Vierer",
+  "Hindernis",
+  "Drehung",
+  "ZweiUnten",
+  "OMAStatements.S_sync_aperiodic_strong_n_1",
+  "OMAReductions.R_sync_aperiodic_strong_n_1_R1",
+  "VierRang",
+  "FuenfBasis",
+  "FuenfZwei",
+  "FuenfWege",
+  "FuenfOben",
+  "FuenfKlein",
+  "FuenfDrei",
+  "Schranken",
+  "Zyklus",
+  "VierRegeln",
+  "VierProjektion",
+  "VierOrbit",
+  "TafelNull",
+  "TafelPaar",
+  "VierPaar",
+  "TafelDicht",
+  "VierDicht",
+  "FuenfRandEins",
+  "FuenfRandZweiDrei",
+  "FuenfRang",
+  "ProjektionTypen",
+  "KongZahl",
+  "KongSumme",
+  "KongWort",
+  "KongWege",
+  "KongKante",
+  "KongOrdnung",
+  "KongMin",
+  "KongWahl",
+  "KongRueck",
+  "KongBesuch",
+  "KongSchranke",
+  "KongTeilung",
+  "Kongruenzen",
+  "LowRank",
+]

@@ -1,0 +1,6 @@
+.lake/
+*.olean
+*.ilean
+*.ir
+__pycache__/
+tests/Tafel*.lean
